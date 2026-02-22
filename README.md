@@ -33,4 +33,9 @@ Phase 4: Triggering the Telnet Prompt
 If Port 23 showed as OPEN in the previous step, use this command to pop the login screen
 nc 192.168.254.254 23
 
-i still didn't know the password and username but but if you know the password and the user you can try it 
+i still didn't know the password and username but but if you know the password and the username  you can try it 
+
+Some command wont work in your devices since weren't using the same phone im using The Redmi note 14 4g tanzanite and pls do your own research to before doing it 
+
+Warning ⚠️:if your device gets brick i
+dont have any responsibility to it since it is your actions 
